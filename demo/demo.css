@@ -1,0 +1,286 @@
+:root {
+  --paper: #f5ebd7;
+  --card: #fffaf0;
+  --ink: #171419;
+  --muted: #625a58;
+  --yellow: #ffd53f;
+  --red: #ed3d2e;
+  --blue: #8fd6ea;
+  color-scheme: light;
+  color: var(--ink);
+  background: var(--paper) radial-gradient(#17141922 1px, transparent 1px) 0 0 / 8px 8px;
+  font:
+    16px / 1.45 "Trebuchet MS",
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.demo {
+  display: grid;
+  gap: 24px;
+  width: min(1240px, 100% - 24px);
+  margin: 20px auto 48px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+.intro {
+  display: grid;
+  gap: 8px;
+  max-width: 760px;
+}
+
+.intro h1 {
+  font:
+    400 clamp(2.4rem, 9vw, 3.6rem) / 1 Impact,
+    "Arial Narrow Bold",
+    "Arial Black",
+    sans-serif;
+  text-transform: uppercase;
+}
+
+.aside {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+a {
+  color: inherit;
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: auto auto minmax(300px, 1fr);
+  gap: 24px;
+  align-items: start;
+  justify-content: start;
+}
+
+.column {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+
+.column h2,
+.log h2 {
+  font-size: 1rem;
+}
+
+.phone {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  /* The borders are outside the screen, so the page inside is exactly 375 px wide. */
+  width: 381px;
+  height: 700px;
+  border: 3px solid var(--ink);
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  transition: width 0.2s;
+}
+
+.phone.narrow {
+  width: 326px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 22px 4px;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: var(--paper);
+}
+
+.off {
+  display: grid;
+  place-content: center;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 375px;
+}
+
+button,
+select,
+.control {
+  text-decoration: none;
+  font: inherit;
+  color: inherit;
+  padding: 6px 12px;
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  background: var(--card);
+  cursor: pointer;
+}
+
+button:disabled {
+  color: var(--muted);
+  cursor: default;
+}
+
+button:hover:enabled,
+.control:hover {
+  background: var(--yellow);
+}
+
+button[aria-pressed="true"]:enabled {
+  color: #fff;
+  background: var(--red);
+}
+
+:focus-visible {
+  outline: 4px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.switch {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 4px;
+  cursor: pointer;
+}
+
+.switch input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--ink);
+}
+
+.expect {
+  max-width: 375px;
+  min-height: 4.4em;
+  font-size: 0.9rem;
+}
+
+.log {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 10px;
+  height: 790px;
+  padding: 14px;
+  background: var(--card);
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.log-head,
+.new-duel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.new-duel label {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.entries {
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  font-size: 0.85rem;
+}
+
+.entries li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid #17141922;
+}
+
+.entries time {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.entries span {
+  grid-column: 2;
+}
+
+.entries span::before {
+  content: "→ ";
+  color: var(--red);
+  font-weight: 700;
+}
+
+@media (max-width: 1180px) {
+  .stage {
+    grid-template-columns: auto auto;
+  }
+
+  .log {
+    grid-column: 1 / -1;
+    height: 480px;
+  }
+}
+
+@media (max-width: 800px) {
+  .stage {
+    grid-template-columns: 1fr;
+  }
+
+  .column {
+    justify-items: stretch;
+  }
+
+  .phone,
+  .phone.narrow {
+    width: 100%;
+    max-width: 381px;
+    height: 620px;
+    justify-self: center;
+  }
+
+  .switch {
+    display: none;
+  }
+}
+
+.friend {
+  max-width: 375px;
+}
+
+.button {
+  padding: 8px 16px;
+  color: #fff;
+  background: var(--red);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
