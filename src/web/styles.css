@@ -1,0 +1,366 @@
+:root {
+  --paper: #f5ebd7;
+  --card: #fffaf0;
+  --ink: #171419;
+  --muted: #625a58;
+  --yellow: #ffd53f;
+  --red: #ed3d2e;
+  --green: #8fdcb4;
+  --blue: #8fd6ea;
+  color: var(--ink);
+  background: var(--paper) radial-gradient(#17141922 1px, transparent 1px) 0 0 / 8px 8px;
+  font:
+    17px / 1.45 "Trebuchet MS",
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main,
+form.notice {
+  display: grid;
+  gap: 20px;
+  width: min(720px, 100% - 32px);
+  margin: 24px auto 48px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 5vw, 2.1rem);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.home h1,
+.versus,
+.countdown strong,
+.player output {
+  font-family: Impact, "Arial Narrow Bold", "Arial Black", sans-serif;
+  font-weight: 400;
+}
+
+.home h1 {
+  font-size: clamp(3rem, 12vw, 5rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.card {
+  display: grid;
+  gap: 18px;
+  padding: clamp(18px, 4vw, 30px);
+  background: var(--card);
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.notice {
+  justify-items: center;
+  text-align: center;
+}
+
+.won {
+  background: var(--yellow);
+}
+
+.banner {
+  padding: 8px 14px;
+  color: #fff;
+  background: var(--ink);
+  text-align: center;
+}
+
+button,
+.primary,
+input {
+  font: inherit;
+  color: inherit;
+  border: 3px solid var(--ink);
+  border-radius: 0;
+}
+
+button,
+.primary {
+  padding: 10px 20px;
+  background: var(--card);
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--red);
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.primary:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
+
+.primary:disabled {
+  color: var(--muted);
+  background: transparent;
+  box-shadow: none;
+  cursor: default;
+}
+
+.quiet {
+  justify-self: center;
+  padding: 6px 12px;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  text-decoration: underline;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 4px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  font-weight: 700;
+}
+
+input:not([type="radio"]) {
+  padding: 10px 12px;
+  background: #fff;
+  font-weight: 400;
+}
+
+.notice .field,
+.notice input {
+  width: min(100%, 420px);
+  text-align: left;
+}
+
+.topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.topics legend {
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.topic {
+  display: grid;
+  padding: 12px 14px;
+  border: 3px solid var(--ink);
+  background: #fff;
+  cursor: pointer;
+}
+
+.topic:has(:checked) {
+  background: var(--yellow);
+}
+
+.topic:has(:focus-visible) {
+  outline: 4px solid var(--blue);
+}
+
+.topic input {
+  position: absolute;
+  opacity: 0;
+}
+
+.topic span {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 6px 4px;
+  text-align: right;
+  border-bottom: 2px solid #17141922;
+}
+
+th:first-child,
+td:first-child {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.scoreboard {
+  padding-bottom: 10px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 14px;
+}
+
+.player {
+  position: relative;
+  display: grid;
+  overflow-wrap: anywhere;
+}
+
+.player:last-child {
+  text-align: right;
+}
+
+.player output {
+  font-size: 2.4rem;
+  line-height: 1.1;
+}
+
+/* On one line and growing towards the middle, so a narrow screen does not push it over the card. */
+.player small {
+  position: absolute;
+  inset: 100% auto auto 0;
+  color: var(--red);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.player:last-child small {
+  inset: 100% 0 auto auto;
+}
+
+.versus {
+  padding: 6px 12px;
+  color: #fff;
+  background: var(--red);
+  border: 3px solid var(--ink);
+  font-size: 1.3rem;
+  rotate: -4deg;
+}
+
+.countdown {
+  justify-items: center;
+}
+
+.countdown strong {
+  font-size: 9rem;
+  line-height: 1;
+}
+
+.time {
+  position: relative;
+  height: 30px;
+  border: 3px solid var(--ink);
+  background: #fff;
+}
+
+.time i {
+  display: block;
+  height: 100%;
+  background: var(--blue);
+  transform-origin: left;
+  animation: run-out linear forwards;
+}
+
+.time span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  font-weight: 700;
+}
+
+@keyframes run-out {
+  from {
+    transform: scaleX(var(--from));
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 12px;
+}
+
+.option {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  min-height: 62px;
+  padding: 8px 14px;
+  border: 3px solid var(--ink);
+  background: #fff;
+  text-align: left;
+}
+
+button.option:enabled:hover {
+  background: var(--yellow);
+}
+
+.option b {
+  width: 1.2em;
+  text-align: center;
+}
+
+.option em {
+  padding: 1px 8px;
+  color: #fff;
+  background: var(--ink);
+  font-size: 0.85rem;
+  font-style: normal;
+}
+
+.option em:first-of-type {
+  margin-left: auto;
+}
+
+.chosen {
+  background: var(--yellow);
+}
+
+.right {
+  background: var(--green);
+}
+
+.wrong {
+  background: #f9b4ac;
+}
+
+.faded {
+  color: var(--muted);
+}
+
+.hint {
+  color: var(--muted);
+  text-align: center;
+}
