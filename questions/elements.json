@@ -1,0 +1,188 @@
+{
+  "title": "Elements",
+  "description": "Symbols, gases and metals",
+  "questions": [
+    {
+      "text": "What is the chemical symbol of gold?",
+      "answer": "Au",
+      "wrong": ["Ag", "Go", "Gd"],
+      "note": "It comes from the Latin aurum.",
+      "source": "https://en.wikipedia.org/wiki/Gold"
+    },
+    {
+      "text": "Which element has the symbol Fe?",
+      "answer": "Iron",
+      "wrong": ["Fluorine", "Fermium", "Francium"],
+      "note": "It comes from the Latin ferrum.",
+      "source": "https://en.wikipedia.org/wiki/Iron"
+    },
+    {
+      "text": "What is the chemical symbol of silver?",
+      "answer": "Ag",
+      "wrong": ["Si", "Sv", "Au"],
+      "note": "It comes from the Latin argentum.",
+      "source": "https://en.wikipedia.org/wiki/Silver"
+    },
+    {
+      "text": "What is the symbol of potassium?",
+      "answer": "K",
+      "wrong": ["P", "Po", "Pt"],
+      "note": "It comes from kalium. P is phosphorus.",
+      "source": "https://en.wikipedia.org/wiki/Potassium"
+    },
+    {
+      "text": "Which element has the symbol W?",
+      "answer": "Tungsten",
+      "wrong": ["Vanadium", "Xenon", "Titanium"],
+      "note": "W comes from wolfram, its other name.",
+      "source": "https://en.wikipedia.org/wiki/Tungsten"
+    },
+    {
+      "text": "Which is the lightest element?",
+      "answer": "Hydrogen",
+      "wrong": ["Helium", "Lithium", "Carbon"],
+      "note": "Its atom has one proton and one electron.",
+      "source": "https://en.wikipedia.org/wiki/Hydrogen"
+    },
+    {
+      "text": "Which gas makes up most of the air?",
+      "answer": "Nitrogen",
+      "wrong": ["Oxygen", "Argon", "Carbon dioxide"],
+      "note": "About 78% of dry air is nitrogen and about 21% is oxygen.",
+      "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+    },
+    {
+      "text": "Which metal is liquid at room temperature?",
+      "answer": "Mercury",
+      "wrong": ["Lead", "Sodium", "Tin"],
+      "note": "It melts at −38.8 °C.",
+      "source": "https://en.wikipedia.org/wiki/Mercury_(element)"
+    },
+    {
+      "text": "Which halogen is liquid at room temperature?",
+      "answer": "Bromine",
+      "wrong": ["Chlorine", "Iodine", "Fluorine"],
+      "note": "Bromine and mercury are the only elements that are liquid at room temperature.",
+      "source": "https://en.wikipedia.org/wiki/Bromine"
+    },
+    {
+      "text": "What is the chemical formula of table salt?",
+      "answer": "NaCl",
+      "wrong": ["KCl", "NaOH", "CaCl₂"],
+      "note": "Sodium chloride: one sodium for each chlorine.",
+      "source": "https://en.wikipedia.org/wiki/Sodium_chloride"
+    },
+    {
+      "text": "Which element has atomic number 6?",
+      "answer": "Carbon",
+      "wrong": ["Oxygen", "Nitrogen", "Boron"],
+      "note": "Every carbon atom has 6 protons.",
+      "source": "https://en.wikipedia.org/wiki/Carbon"
+    },
+    {
+      "text": "Which noble gas gives a red-orange glow in signs?",
+      "answer": "Neon",
+      "wrong": ["Argon", "Krypton", "Xenon"],
+      "note": "William Ramsay and Morris Travers discovered it in London in 1898.",
+      "source": "https://en.wikipedia.org/wiki/Neon"
+    },
+    {
+      "text": "What is the pH of pure water at 25 °C?",
+      "answer": "7",
+      "wrong": ["0", "1", "14"],
+      "note": "Lower is acidic, higher is basic.",
+      "source": "https://en.wikipedia.org/wiki/PH"
+    },
+    {
+      "text": "Which element is the most common in Earth's crust by mass?",
+      "answer": "Oxygen",
+      "wrong": ["Silicon", "Iron", "Aluminium"],
+      "note": "It makes up about 49% of the crust by mass, mostly bound in oxides.",
+      "source": "https://en.wikipedia.org/wiki/Oxygen"
+    },
+    {
+      "text": "Which element did Marie Curie name after her home country?",
+      "answer": "Polonium",
+      "wrong": ["Radium", "Francium", "Germanium"],
+      "note": "She discovered it with Pierre Curie in 1898.",
+      "source": "https://en.wikipedia.org/wiki/Polonium"
+    },
+    {
+      "text": "How many elements are known today?",
+      "answer": "118",
+      "wrong": ["92", "108", "126"],
+      "note": "The last four were named in 2016.",
+      "source": "https://en.wikipedia.org/wiki/Periodic_table"
+    },
+    {
+      "text": "What is dry ice?",
+      "answer": "Solid carbon dioxide",
+      "wrong": ["Frozen nitrogen", "Water ice below −100 °C", "Frozen helium"],
+      "note": "At normal pressure it turns straight into gas, at −78.5 °C.",
+      "source": "https://en.wikipedia.org/wiki/Dry_ice"
+    },
+    {
+      "text": "Which gas do plants take in to make sugar in sunlight?",
+      "answer": "Carbon dioxide",
+      "wrong": ["Oxygen", "Nitrogen", "Hydrogen"],
+      "note": "Photosynthesis gives off oxygen.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "text": "What is the formula of ozone?",
+      "answer": "O₃",
+      "wrong": ["O₂", "CO₂", "H₂O₂"],
+      "note": "Three oxygen atoms. The air we breathe has O₂.",
+      "source": "https://en.wikipedia.org/wiki/Ozone"
+    },
+    {
+      "text": "Which element is named after the Sun?",
+      "answer": "Helium",
+      "wrong": ["Selenium", "Hydrogen", "Neon"],
+      "note": "It was first seen as a line in the light of the Sun in 1868.",
+      "source": "https://en.wikipedia.org/wiki/Helium"
+    },
+    {
+      "text": "Which element is named after the Moon?",
+      "answer": "Selenium",
+      "wrong": ["Tellurium", "Helium", "Cerium"],
+      "note": "Selene is the Moon in Greek. Tellurium is named after the Earth.",
+      "source": "https://en.wikipedia.org/wiki/Selenium"
+    },
+    {
+      "text": "What does the atomic number of an element count?",
+      "answer": "Protons",
+      "wrong": ["Neutrons", "Electron shells", "Protons and neutrons"],
+      "note": "Protons and neutrons together give the mass number.",
+      "source": "https://en.wikipedia.org/wiki/Atomic_number"
+    },
+    {
+      "text": "What are pencil cores made of?",
+      "answer": "Graphite and clay",
+      "wrong": ["Lead", "Tin", "Charcoal and wax"],
+      "note": "Pencils never had lead in them.",
+      "source": "https://en.wikipedia.org/wiki/Pencil"
+    },
+    {
+      "text": "Who arranged the first periodic table that left gaps for elements not yet found?",
+      "answer": "Dmitri Mendeleev",
+      "wrong": ["John Dalton", "Antoine Lavoisier", "Niels Bohr"],
+      "note": "He published it in 1869 and predicted gallium and germanium.",
+      "source": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+    },
+    {
+      "text": "Which form of carbon is the hardest natural material?",
+      "answer": "Diamond",
+      "wrong": ["Graphite", "Charcoal", "Soot"],
+      "note": "Graphite, also pure carbon, is soft enough to write with.",
+      "source": "https://en.wikipedia.org/wiki/Diamond"
+    },
+    {
+      "text": "What does the nucleus of an ordinary hydrogen atom hold?",
+      "answer": "One proton",
+      "wrong": ["One proton and one neutron", "Two protons", "One neutron"],
+      "note": "With a neutron it would be deuterium.",
+      "source": "https://en.wikipedia.org/wiki/Isotopes_of_hydrogen"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "title": "Space",
+  "description": "Planets, moons and missions",
+  "questions": [
+    {
+      "text": "Which planet has the shortest day?",
+      "answer": "Jupiter",
+      "wrong": ["Saturn", "Earth", "Mars"],
+      "note": "Jupiter turns once in just under 10 hours, faster than any other planet.",
+      "source": "https://en.wikipedia.org/wiki/Jupiter"
+    },
+    {
+      "text": "Which planet has the hottest surface?",
+      "answer": "Venus",
+      "wrong": ["Mercury", "Mars", "Jupiter"],
+      "note": "Mercury is closer to the Sun, but the thick carbon dioxide atmosphere of Venus traps heat.",
+      "source": "https://en.wikipedia.org/wiki/Venus"
+    },
+    {
+      "text": "How long does sunlight take to reach Earth?",
+      "answer": "About 8 minutes",
+      "wrong": ["About 8 seconds", "About 80 minutes", "About 8 hours"],
+      "note": "From the surface of the Sun it takes about 8.3 minutes.",
+      "source": "https://en.wikipedia.org/wiki/Sunlight"
+    },
+    {
+      "text": "On which planet does one rotation take longer than one trip around the Sun?",
+      "answer": "Venus",
+      "wrong": ["Mercury", "Uranus", "Mars"],
+      "note": "Venus needs 243 Earth days to turn once and 224.7 to orbit the Sun.",
+      "source": "https://en.wikipedia.org/wiki/Venus"
+    },
+    {
+      "text": "What was the first artificial satellite?",
+      "answer": "Sputnik 1",
+      "wrong": ["Explorer 1", "Vostok 1", "Telstar 1"],
+      "note": "It was launched on 4 October 1957 and sent radio pulses for three weeks.",
+      "source": "https://en.wikipedia.org/wiki/Sputnik_1"
+    },
+    {
+      "text": "Which mission first landed people on the Moon?",
+      "answer": "Apollo 11",
+      "wrong": ["Apollo 8", "Apollo 13", "Apollo 17"],
+      "note": "Neil Armstrong and Buzz Aldrin landed on 20 July 1969.",
+      "source": "https://en.wikipedia.org/wiki/Apollo_11"
+    },
+    {
+      "text": "What is the largest moon in the Solar System?",
+      "answer": "Ganymede",
+      "wrong": ["Titan", "Callisto", "The Moon"],
+      "note": "Ganymede orbits Jupiter and is larger than the planet Mercury.",
+      "source": "https://en.wikipedia.org/wiki/Ganymede_(moon)"
+    },
+    {
+      "text": "Where is Olympus Mons, the tallest known volcano on any planet?",
+      "answer": "Mars",
+      "wrong": ["Venus", "Earth", "Mercury"],
+      "note": "It rises about 22 km, roughly two and a half times the height of Everest above sea level.",
+      "source": "https://en.wikipedia.org/wiki/Olympus_Mons"
+    },
+    {
+      "text": "What does a light-year measure?",
+      "answer": "Distance",
+      "wrong": ["Time", "Speed", "Brightness"],
+      "note": "It is how far light travels in one year: about 9.46 trillion kilometres.",
+      "source": "https://en.wikipedia.org/wiki/Light-year"
+    },
+    {
+      "text": "Which element makes up most of the mass of the Sun?",
+      "answer": "Hydrogen",
+      "wrong": ["Helium", "Oxygen", "Carbon"],
+      "note": "The surface layer is about 73% hydrogen and 25% helium by mass.",
+      "source": "https://en.wikipedia.org/wiki/Sun"
+    },
+    {
+      "text": "What lies between the orbits of Mars and Jupiter?",
+      "answer": "The main asteroid belt",
+      "wrong": ["The Kuiper belt", "The Oort cloud", "The rings of Saturn"],
+      "note": "Its largest object, Ceres, is a dwarf planet.",
+      "source": "https://en.wikipedia.org/wiki/Asteroid_belt"
+    },
+    {
+      "text": "Which planet is less dense than water?",
+      "answer": "Saturn",
+      "wrong": ["Neptune", "Uranus", "Jupiter"],
+      "note": "Its average density is about 0.69 grams per cubic centimetre.",
+      "source": "https://en.wikipedia.org/wiki/Saturn"
+    },
+    {
+      "text": "Which planet is closest to the Sun?",
+      "answer": "Mercury",
+      "wrong": ["Venus", "Mars", "Earth"],
+      "note": "It is also the smallest of the eight planets.",
+      "source": "https://en.wikipedia.org/wiki/Mercury_(planet)"
+    },
+    {
+      "text": "What is the name of the galaxy that contains the Solar System?",
+      "answer": "The Milky Way",
+      "wrong": ["Andromeda", "Triangulum", "The Large Magellanic Cloud"],
+      "note": "The Sun is one of 100 to 400 billion stars in it.",
+      "source": "https://en.wikipedia.org/wiki/Milky_Way"
+    },
+    {
+      "text": "Who was the first person in space?",
+      "answer": "Yuri Gagarin",
+      "wrong": ["Alan Shepard", "Neil Armstrong", "Alexei Leonov"],
+      "note": "Vostok 1 carried him once around Earth on 12 April 1961.",
+      "source": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+    },
+    {
+      "text": "Who was the first woman in space?",
+      "answer": "Valentina Tereshkova",
+      "wrong": ["Sally Ride", "Svetlana Savitskaya", "Mae Jemison"],
+      "note": "She flew Vostok 6 in June 1963.",
+      "source": "https://en.wikipedia.org/wiki/Valentina_Tereshkova"
+    },
+    {
+      "text": "Which planet spins on its side, with its axis tilted by about 98 degrees?",
+      "answer": "Uranus",
+      "wrong": ["Neptune", "Saturn", "Mars"],
+      "note": "Each pole gets about 42 years of sunlight and then 42 years of darkness.",
+      "source": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+      "text": "What is the closest star to the Sun?",
+      "answer": "Proxima Centauri",
+      "wrong": ["Sirius", "Barnard's Star", "Betelgeuse"],
+      "note": "It is a small red dwarf about 4.25 light-years away.",
+      "source": "https://en.wikipedia.org/wiki/Proxima_Centauri"
+    },
+    {
+      "text": "Which planet has the Great Red Spot?",
+      "answer": "Jupiter",
+      "wrong": ["Mars", "Saturn", "Neptune"],
+      "note": "The spot is a storm wider than Earth.",
+      "source": "https://en.wikipedia.org/wiki/Great_Red_Spot"
+    },
+    {
+      "text": "Which space telescope was launched on 25 December 2021?",
+      "answer": "James Webb",
+      "wrong": ["Hubble", "Kepler", "Spitzer"],
+      "note": "It observes mostly in infrared from near the Sun–Earth L2 point.",
+      "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+    },
+    {
+      "text": "What is the brightest star in the night sky?",
+      "answer": "Sirius",
+      "wrong": ["Polaris", "Vega", "Betelgeuse"],
+      "note": "Sirius is almost twice as bright as Canopus, the next brightest.",
+      "source": "https://en.wikipedia.org/wiki/Sirius"
+    },
+    {
+      "text": "Which body was called a planet until 2006?",
+      "answer": "Pluto",
+      "wrong": ["Ceres", "Eris", "Charon"],
+      "note": "The International Astronomical Union made it a dwarf planet in 2006.",
+      "source": "https://en.wikipedia.org/wiki/Pluto"
+    },
+    {
+      "text": "Why does Earth always see the same side of the Moon?",
+      "answer": "The Moon turns once per orbit",
+      "wrong": [
+        "The Moon does not turn at all",
+        "Earth's shadow hides the other side",
+        "The far side never gets sunlight"
+      ],
+      "note": "This is called tidal locking. Most of the far side was first seen in 1959, in photographs from Luna 3.",
+      "source": "https://en.wikipedia.org/wiki/Tidal_locking"
+    },
+    {
+      "text": "Which spacecraft was the first to leave the heliosphere?",
+      "answer": "Voyager 1",
+      "wrong": ["Pioneer 10", "Voyager 2", "New Horizons"],
+      "note": "It crossed the heliopause in August 2012.",
+      "source": "https://en.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+      "text": "About how high does the International Space Station orbit?",
+      "answer": "About 400 km",
+      "wrong": ["About 40 km", "About 4,000 km", "About 36,000 km"],
+      "note": "At that height it goes around Earth roughly every 93 minutes.",
+      "source": "https://en.wikipedia.org/wiki/International_Space_Station"
+    },
+    {
+      "text": "How many planets does the Solar System have?",
+      "answer": "Eight",
+      "wrong": ["Seven", "Nine", "Ten"],
+      "note": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    }
+  ]
+}

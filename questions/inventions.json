@@ -1,0 +1,188 @@
+{
+  "title": "Inventions",
+  "description": "Who made what, and when",
+  "questions": [
+    {
+      "text": "Who received the first patent for the telephone, in 1876?",
+      "answer": "Alexander Graham Bell",
+      "wrong": ["Thomas Edison", "Nikola Tesla", "Guglielmo Marconi"],
+      "note": "The patent was granted in March 1876.",
+      "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+    },
+    {
+      "text": "Who brought printing with movable metal type to Europe, around 1440?",
+      "answer": "Johannes Gutenberg",
+      "wrong": ["Leonardo da Vinci", "William Caxton", "Galileo Galilei"],
+      "note": "His best-known work is the Gutenberg Bible.",
+      "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+    },
+    {
+      "text": "Who discovered penicillin?",
+      "answer": "Alexander Fleming",
+      "wrong": ["Louis Pasteur", "Robert Koch", "Edward Jenner"],
+      "note": "He noticed in 1928 that a mould killed the bacteria around it.",
+      "source": "https://en.wikipedia.org/wiki/Alexander_Fleming"
+    },
+    {
+      "text": "Who made the first powered aeroplane flights in 1903?",
+      "answer": "The Wright brothers",
+      "wrong": ["The Montgolfier brothers", "The Lumière brothers", "The Grimm brothers"],
+      "note": "The first flight, near Kitty Hawk, lasted 12 seconds.",
+      "source": "https://en.wikipedia.org/wiki/Wright_brothers"
+    },
+    {
+      "text": "In which year did Einstein publish special relativity?",
+      "answer": "1905",
+      "wrong": ["1895", "1915", "1925"],
+      "note": "1915 was general relativity.",
+      "source": "https://en.wikipedia.org/wiki/Special_relativity"
+    },
+    {
+      "text": "Who made the first vaccine, against smallpox?",
+      "answer": "Edward Jenner",
+      "wrong": ["Louis Pasteur", "Jonas Salk", "Alexander Fleming"],
+      "note": "In 1796 he used cowpox to protect a boy from smallpox.",
+      "source": "https://en.wikipedia.org/wiki/Edward_Jenner"
+    },
+    {
+      "text": "In which year did the first iPhone go on sale?",
+      "answer": "2007",
+      "wrong": ["2004", "2010", "2001"],
+      "note": "It went on sale in the United States in June 2007.",
+      "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+    },
+    {
+      "text": "What did Galileo discover with his telescope in 1610?",
+      "answer": "Four moons of Jupiter",
+      "wrong": ["The rings of Saturn", "Uranus", "The moons of Mars"],
+      "note": "Io, Europa, Ganymede and Callisto.",
+      "source": "https://en.wikipedia.org/wiki/Galilean_moons"
+    },
+    {
+      "text": "Who discovered X-rays in 1895?",
+      "answer": "Wilhelm Röntgen",
+      "wrong": ["Marie Curie", "Ernest Rutherford", "Max Planck"],
+      "note": "He received the first Nobel Prize in Physics, in 1901.",
+      "source": "https://en.wikipedia.org/wiki/Wilhelm_Röntgen"
+    },
+    {
+      "text": "Who invented dynamite?",
+      "answer": "Alfred Nobel",
+      "wrong": ["Thomas Edison", "Michael Faraday", "Robert Oppenheimer"],
+      "note": "His fortune pays for the Nobel Prizes.",
+      "source": "https://en.wikipedia.org/wiki/Alfred_Nobel"
+    },
+    {
+      "text": "Who set out the laws of motion and gravitation in the Principia in 1687?",
+      "answer": "Isaac Newton",
+      "wrong": ["Galileo Galilei", "Johannes Kepler", "Robert Hooke"],
+      "note": "Its full title is Philosophiæ Naturalis Principia Mathematica.",
+      "source": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+    },
+    {
+      "text": "Who sent the first radio signal across the Atlantic, in 1901?",
+      "answer": "Guglielmo Marconi",
+      "wrong": ["Nikola Tesla", "Alexander Popov", "Heinrich Hertz"],
+      "note": "The signal was the letter S in Morse code.",
+      "source": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+    },
+    {
+      "text": "Who wrote what is often called the first computer program?",
+      "answer": "Ada Lovelace",
+      "wrong": ["Charles Babbage", "Alan Turing", "Grace Hopper"],
+      "note": "It was for Babbage's Analytical Engine, which was never built.",
+      "source": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+    },
+    {
+      "text": "What did Louis Pasteur give his name to?",
+      "answer": "Heating food to kill germs",
+      "wrong": ["A vaccine against polio", "A way to keep food frozen", "A theory of evolution"],
+      "note": "Pasteurisation keeps milk and wine safe for longer.",
+      "source": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+    },
+    {
+      "text": "Who described the double helix of DNA with Francis Crick in 1953?",
+      "answer": "James Watson",
+      "wrong": ["Linus Pauling", "Gregor Mendel", "Charles Darwin"],
+      "note": "They built their model with X-ray data from Rosalind Franklin.",
+      "source": "https://en.wikipedia.org/wiki/James_Watson"
+    },
+    {
+      "text": "Who wrote On the Origin of Species, in 1859?",
+      "answer": "Charles Darwin",
+      "wrong": ["Gregor Mendel", "Jean-Baptiste Lamarck", "Thomas Huxley"],
+      "note": "It set out evolution by natural selection.",
+      "source": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+    },
+    {
+      "text": "What did Copernicus put at the centre of his model of the universe?",
+      "answer": "The Sun",
+      "wrong": ["Earth", "The Moon", "The Milky Way"],
+      "note": "His book came out in 1543, the year he died.",
+      "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+    },
+    {
+      "text": "Who built the first electric battery, in 1800?",
+      "answer": "Alessandro Volta",
+      "wrong": ["André-Marie Ampère", "Luigi Galvani", "Michael Faraday"],
+      "note": "He stacked copper and zinc discs with cloth soaked in brine between them.",
+      "source": "https://en.wikipedia.org/wiki/Voltaic_pile"
+    },
+    {
+      "text": "What does the watt measure?",
+      "answer": "Power",
+      "wrong": ["Energy", "Electric current", "Voltage"],
+      "note": "One watt is one joule per second.",
+      "source": "https://en.wikipedia.org/wiki/Watt"
+    },
+    {
+      "text": "Who discovered the electron, in 1897?",
+      "answer": "J. J. Thomson",
+      "wrong": ["Ernest Rutherford", "Niels Bohr", "James Chadwick"],
+      "note": "Seven of his students went on to win Nobel Prizes.",
+      "source": "https://en.wikipedia.org/wiki/J._J._Thomson"
+    },
+    {
+      "text": "What was taped into a computer logbook in 1947 as the first actual case of a bug being found?",
+      "answer": "A moth",
+      "wrong": ["A cockroach", "A spider", "A mouse"],
+      "note": "It was found in a relay of the Harvard Mark II.",
+      "source": "https://en.wikipedia.org/wiki/Software_bug"
+    },
+    {
+      "text": "Who built the first working television system shown in public, in 1926?",
+      "answer": "John Logie Baird",
+      "wrong": ["Philo Farnsworth", "Vladimir Zworykin", "Guglielmo Marconi"],
+      "note": "He showed it to members of the Royal Institution in London.",
+      "source": "https://en.wikipedia.org/wiki/John_Logie_Baird"
+    },
+    {
+      "text": "Which invention did Tim Berners-Lee propose at CERN in 1989?",
+      "answer": "The World Wide Web",
+      "wrong": ["Email", "The internet", "The search engine"],
+      "note": "The internet already existed. The web runs on top of it.",
+      "source": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+    },
+    {
+      "text": "Which company made the first commercial microprocessor, the 4004, in 1971?",
+      "answer": "Intel",
+      "wrong": ["IBM", "Texas Instruments", "Motorola"],
+      "note": "It had about 2,300 transistors.",
+      "source": "https://en.wikipedia.org/wiki/Intel_4004"
+    },
+    {
+      "text": "Which material did Charles Goodyear make stronger by vulcanising it?",
+      "answer": "Rubber",
+      "wrong": ["Steel", "Glass", "Leather"],
+      "note": "He heated rubber with sulfur, and patented it in 1844.",
+      "source": "https://en.wikipedia.org/wiki/Charles_Goodyear"
+    },
+    {
+      "text": "Who made the first photograph that still survives, around 1827?",
+      "answer": "Nicéphore Niépce",
+      "wrong": ["Louis Daguerre", "William Henry Fox Talbot", "George Eastman"],
+      "note": "It shows a real scene, and the exposure took hours or even days.",
+      "source": "https://en.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "title": "Kazakhstan",
+  "description": "Cities, steppe and history",
+  "questions": [
+    {
+      "text": "What is the capital of Kazakhstan?",
+      "answer": "Astana",
+      "wrong": ["Almaty", "Shymkent", "Karaganda"],
+      "note": "The government moved there from Almaty in 1997.",
+      "source": "https://en.wikipedia.org/wiki/Astana"
+    },
+    {
+      "text": "What is the largest city of Kazakhstan?",
+      "answer": "Almaty",
+      "wrong": ["Astana", "Shymkent", "Aktobe"],
+      "note": "It was the capital until 1997 and is still the largest city.",
+      "source": "https://en.wikipedia.org/wiki/Almaty"
+    },
+    {
+      "text": "What was Astana called from 2019 to 2022?",
+      "answer": "Nur-Sultan",
+      "wrong": ["Akmola", "Tselinograd", "Akmolinsk"],
+      "note": "It was renamed in 2019 and got the name Astana back in 2022.",
+      "source": "https://en.wikipedia.org/wiki/Astana"
+    },
+    {
+      "text": "What is the currency of Kazakhstan?",
+      "answer": "The tenge",
+      "wrong": ["The som", "The manat", "The ruble"],
+      "note": "It replaced the Soviet ruble in November 1993.",
+      "source": "https://en.wikipedia.org/wiki/Kazakhstani_tenge"
+    },
+    {
+      "text": "Which lake in Kazakhstan is fresh in the west and salty in the east?",
+      "answer": "Balkhash",
+      "wrong": ["Alakol", "Zaysan", "Kaindy"],
+      "note": "The two parts are joined by a strait only about 3.5 km wide.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Balkhash"
+    },
+    {
+      "text": "Which sea on the border with Uzbekistan has lost most of its water since the 1960s?",
+      "answer": "The Aral Sea",
+      "wrong": ["The Caspian Sea", "The Black Sea", "The Sea of Azov"],
+      "note": "The rivers that fed it were turned to irrigate cotton and other crops.",
+      "source": "https://en.wikipedia.org/wiki/Aral_Sea"
+    },
+    {
+      "text": "What is the highest point of Kazakhstan?",
+      "answer": "Khan Tengri",
+      "wrong": ["Belukha", "Talgar", "Big Almaty Peak"],
+      "note": "It stands on the border of Kazakhstan, Kyrgyzstan and China.",
+      "source": "https://en.wikipedia.org/wiki/Khan_Tengri"
+    },
+    {
+      "text": "When did Kazakhstan declare independence?",
+      "answer": "16 December 1991",
+      "wrong": ["25 October 1990", "31 August 1991", "1 January 1992"],
+      "note": "It was the last Soviet republic to do so.",
+      "source": "https://en.wikipedia.org/wiki/Kazakhstan"
+    },
+    {
+      "text": "From which cosmodrome did Sputnik 1 and Yuri Gagarin take off?",
+      "answer": "Baikonur",
+      "wrong": ["Plesetsk", "Vostochny", "Kapustin Yar"],
+      "note": "It lies in Kazakhstan, and Russia rents it for 115 million US dollars a year.",
+      "source": "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+    },
+    {
+      "text": "Which lake near Almaty has the trunks of a drowned spruce forest standing in it?",
+      "answer": "Kaindy",
+      "wrong": ["Kolsai", "Big Almaty Lake", "Issyk"],
+      "note": "An earthquake in 1911 caused the landslide that dammed the gorge.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Kaindy"
+    },
+    {
+      "text": "Which Kazakh instrument has two strings and is plucked?",
+      "answer": "The dombra",
+      "wrong": ["The kobyz", "The sybyzgy", "The zhetigen"],
+      "note": "It is strummed or plucked, and Kazakhstan has kept a Dombra Day on the first Sunday of July since 2018.",
+      "source": "https://en.wikipedia.org/wiki/Dombra"
+    },
+    {
+      "text": "Which alphabet is Kazakh moving to from Cyrillic?",
+      "answer": "Latin",
+      "wrong": ["Arabic", "Greek", "Old Turkic"],
+      "note": "The government plans to finish the change by 2031.",
+      "source": "https://en.wikipedia.org/wiki/Kazakh_alphabets"
+    },
+    {
+      "text": "Which Kazakh poet wrote The Book of Words?",
+      "answer": "Abai Qunanbaiuly",
+      "wrong": ["Mukhtar Auezov", "Shokan Valikhanov", "Magzhan Zhumabayev"],
+      "note": "Abai lived from 1845 to 1904 and also translated Krylov's fables and Pushkin's Eugene Onegin.",
+      "source": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly"
+    },
+    {
+      "text": "Who wrote the novel Abai's Path?",
+      "answer": "Mukhtar Auezov",
+      "wrong": ["Abai Qunanbaiuly", "Olzhas Suleimenov", "Ilyas Yesenberlin"],
+      "note": "The novel follows the life of the poet Abai.",
+      "source": "https://en.wikipedia.org/wiki/Mukhtar_Auezov"
+    },
+    {
+      "text": "What was the former name of Almaty?",
+      "answer": "Alma-Ata",
+      "wrong": ["Akmola", "Tselinograd", "Semipalatinsk"],
+      "note": "Alma-Ata translates as father of the apples.",
+      "source": "https://en.wikipedia.org/wiki/Almaty"
+    },
+    {
+      "text": "What is Nauryz?",
+      "answer": "The spring new year, on the March equinox",
+      "wrong": ["An autumn harvest feast", "The winter solstice", "Independence Day"],
+      "note": "All five Central Asian countries keep it as a public holiday.",
+      "source": "https://en.wikipedia.org/wiki/Nowruz"
+    },
+    {
+      "text": "In which horseback game do riders fight for a goat carcass?",
+      "answer": "Kokpar",
+      "wrong": ["Baiga", "Kyz kuu", "Audaryspak"],
+      "note": "Elsewhere in Central Asia the same game is called buzkashi, kök-börü or ulak tartysh.",
+      "source": "https://en.wikipedia.org/wiki/Buzkashi"
+    },
+    {
+      "text": "Kazakhstan produces more of which element than any other country?",
+      "answer": "Uranium",
+      "wrong": ["Gold", "Copper", "Lithium"],
+      "note": "It has been the largest producer since 2009.",
+      "source": "https://en.wikipedia.org/wiki/Uranium_mining_in_Kazakhstan"
+    },
+    {
+      "text": "How many countries share a land border with Kazakhstan?",
+      "answer": "5",
+      "wrong": ["4", "6", "7"],
+      "note": "Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan.",
+      "source": "https://en.wikipedia.org/wiki/Kazakhstan"
+    },
+    {
+      "text": "What is the name of the high-mountain skating rink above Almaty?",
+      "answer": "Medeu",
+      "wrong": ["Shymbulak", "Alau", "Sunkar"],
+      "note": "It lies 1,691 m above sea level.",
+      "source": "https://en.wikipedia.org/wiki/Medeu"
+    },
+    {
+      "text": "At which Soviet site in Kazakhstan were hundreds of nuclear bombs tested?",
+      "answer": "Semipalatinsk",
+      "wrong": ["Novaya Zemlya", "Kapustin Yar", "Lop Nur"],
+      "note": "The tests ran from 1949 to 1989, and the site was closed on 29 August 1991.",
+      "source": "https://en.wikipedia.org/wiki/Semipalatinsk_Test_Site"
+    },
+    {
+      "text": "What flies under the sun on the flag of Kazakhstan?",
+      "answer": "A steppe eagle",
+      "wrong": ["A falcon", "A swan", "A crane"],
+      "note": "The flag is sky blue, with a golden sun and eagle.",
+      "source": "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan"
+    },
+    {
+      "text": "Which antelope with a large, drooping nose lives on the Kazakh steppe?",
+      "answer": "The saiga",
+      "wrong": ["The gazelle", "The oryx", "The impala"],
+      "note": "About 99% of the saigas in the world live in Kazakhstan.",
+      "source": "https://en.wikipedia.org/wiki/Saiga_antelope"
+    },
+    {
+      "text": "What is beshbarmak?",
+      "answer": "Boiled meat with noodles",
+      "wrong": ["Fermented mare's milk", "Fried dough", "Horse sausage"],
+      "note": "Its name means five fingers, because it is eaten by hand.",
+      "source": "https://en.wikipedia.org/wiki/Beshbarmak"
+    },
+    {
+      "text": "What is kumis?",
+      "answer": "Fermented mare's milk",
+      "wrong": ["Camel's milk tea", "Boiled meat soup", "A sweet pastry"],
+      "note": "It is slightly alcoholic and a traditional drink of the steppe.",
+      "source": "https://en.wikipedia.org/wiki/Kumis"
+    },
+    {
+      "text": "What is a Kazakh yurt covered with?",
+      "answer": "Felt",
+      "wrong": ["Birch bark", "Clay", "Reed mats only"],
+      "note": "A wooden lattice frame holds layers of felt made from sheep's wool.",
+      "source": "https://en.wikipedia.org/wiki/Yurt"
+    }
+  ]
+}

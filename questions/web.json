@@ -1,0 +1,190 @@
+{
+  "title": "The web",
+  "description": "Protocols, browsers and status codes",
+  "questions": [
+    {
+      "text": "Which HTTP status code means that the client sent too many requests?",
+      "answer": "429",
+      "wrong": ["403", "408", "503"],
+      "note": "The response may carry Retry-After, which says how long to wait.",
+      "source": "https://www.rfc-editor.org/rfc/rfc6585"
+    },
+    {
+      "text": "Which status code belongs to a teapot that refuses to brew coffee?",
+      "answer": "418",
+      "wrong": ["404", "451", "500"],
+      "note": "It comes from an April Fools' RFC published in 1998.",
+      "source": "https://www.rfc-editor.org/rfc/rfc2324"
+    },
+    {
+      "text": "What is the default port of HTTPS?",
+      "answer": "443",
+      "wrong": ["80", "22", "8080"],
+      "note": "Plain HTTP uses port 80.",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "text": "What does DNS do?",
+      "answer": "Turns domain names into IP addresses",
+      "wrong": [
+        "Encrypts pages on their way to you",
+        "Stores passwords as hashes",
+        "Turns HTML into pixels"
+      ],
+      "note": "It is often compared to a phone book.",
+      "source": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    },
+    {
+      "text": "Which HTTP method is not idempotent?",
+      "answer": "POST",
+      "wrong": ["GET", "PUT", "DELETE"],
+      "note": "Repeating a POST may create a second order. Repeating the others changes nothing more.",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "text": "Who invented the World Wide Web?",
+      "answer": "Tim Berners-Lee",
+      "wrong": ["Vint Cerf", "Linus Torvalds", "Marc Andreessen"],
+      "note": "He proposed it in 1989 while working at CERN.",
+      "source": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+      "text": "How long is an IPv6 address?",
+      "answer": "128 bits",
+      "wrong": ["32 bits", "64 bits", "256 bits"],
+      "note": "An IPv4 address has only 32 bits.",
+      "source": "https://www.rfc-editor.org/rfc/rfc8200"
+    },
+    {
+      "text": "What does typeof null return in JavaScript?",
+      "answer": "\"object\"",
+      "wrong": ["\"null\"", "\"undefined\"", "\"number\""],
+      "note": "It is a mistake from the first version of the language that is too widely used to fix.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof"
+    },
+    {
+      "text": "How does a WebSocket connection start?",
+      "answer": "As an HTTP request",
+      "wrong": ["As a UDP datagram", "As an FTP session", "As an SSH handshake"],
+      "note": "The server answers with 101 Switching Protocols. Every duel here starts this way.",
+      "source": "https://www.rfc-editor.org/rfc/rfc6455"
+    },
+    {
+      "text": "Which cookie attribute hides the cookie from JavaScript?",
+      "answer": "HttpOnly",
+      "wrong": ["Secure", "SameSite", "Domain"],
+      "note": "A script injected into the page cannot read such a cookie.",
+      "source": "https://www.rfc-editor.org/rfc/rfc6265"
+    },
+    {
+      "text": "What does CSS stand for?",
+      "answer": "Cascading Style Sheets",
+      "wrong": ["Computer Style Sheets", "Creative Style System", "Colorful Style Sheets"],
+      "note": "\"Cascading\" is about which rule wins when several apply.",
+      "source": "https://en.wikipedia.org/wiki/CSS"
+    },
+    {
+      "text": "Which of these status codes is a permanent redirect?",
+      "answer": "301",
+      "wrong": ["302", "304", "307"],
+      "note": "302 and 307 are temporary, and 304 means that the cached copy is still good.",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "text": "What does 0.1 + 0.2 === 0.3 give in JavaScript?",
+      "answer": "false",
+      "wrong": ["true", "undefined", "NaN"],
+      "note": "Binary floating point cannot store 0.1 exactly, and the sum is 0.30000000000000004."
+    },
+    {
+      "text": "Which status code means that the server understood the request but refuses it?",
+      "answer": "403",
+      "wrong": ["401", "400", "404"],
+      "note": "401 asks for credentials. 403 refuses whatever they are.",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "text": "What is the default port of HTTP?",
+      "answer": "80",
+      "wrong": ["8080", "443", "21"],
+      "note": "HTTPS uses 443.",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "text": "Which status code tells a browser that its cached copy is still good?",
+      "answer": "304",
+      "wrong": ["200", "204", "302"],
+      "note": "304 Not Modified comes without a body, so nothing is downloaded again.",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "text": "What does status code 503 mean?",
+      "answer": "Service Unavailable",
+      "wrong": ["Bad Gateway", "Gateway Timeout", "Internal Server Error"],
+      "note": "502 is Bad Gateway, 504 is Gateway Timeout and 500 is Internal Server Error.",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "text": "Which status code means that a new resource was created?",
+      "answer": "201",
+      "wrong": ["200", "202", "204"],
+      "note": "202 means accepted for processing later, and 204 means success with no body.",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "text": "Which protocol did TLS replace?",
+      "answer": "SSL",
+      "wrong": ["SSH", "FTP", "IPsec"],
+      "note": "TLS grew out of SSL 3.0, and every version of SSL is now deprecated.",
+      "source": "https://en.wikipedia.org/wiki/Transport_Layer_Security"
+    },
+    {
+      "text": "How long is an IPv4 address?",
+      "answer": "32 bits",
+      "wrong": ["16 bits", "64 bits", "128 bits"],
+      "note": "That gives a little over 4 billion addresses.",
+      "source": "https://en.wikipedia.org/wiki/IPv4"
+    },
+    {
+      "text": "What does [] + [] give in JavaScript?",
+      "answer": "An empty string",
+      "wrong": ["An empty array", "0", "undefined"],
+      "note": "Both arrays become empty strings before + joins them."
+    },
+    {
+      "text": "What does typeof NaN give in JavaScript?",
+      "answer": "\"number\"",
+      "wrong": ["\"NaN\"", "\"undefined\"", "\"object\""],
+      "note": "NaN, not a number, is itself a value of the number type.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof"
+    },
+    {
+      "text": "What does the S in HTTPS stand for?",
+      "answer": "Secure",
+      "wrong": ["Simple", "Server", "Session"],
+      "note": "HTTPS is HTTP over an encrypted TLS connection.",
+      "source": "https://en.wikipedia.org/wiki/HTTPS"
+    },
+    {
+      "text": "What does URL stand for?",
+      "answer": "Uniform Resource Locator",
+      "wrong": ["Universal Resource Link", "Uniform Request Line", "Unified Routing Locator"],
+      "note": "A URL says where a resource is and how to get it.",
+      "source": "https://en.wikipedia.org/wiki/URL"
+    },
+    {
+      "text": "Which response header tells a browser to use only HTTPS for a site from now on?",
+      "answer": "Strict-Transport-Security",
+      "wrong": ["Content-Security-Policy", "X-Frame-Options", "Upgrade"],
+      "note": "This is HSTS. The browser remembers it for the time the header gives.",
+      "source": "https://www.rfc-editor.org/rfc/rfc6797"
+    },
+    {
+      "text": "Which function turns a JSON string into a JavaScript value?",
+      "answer": "JSON.parse",
+      "wrong": ["JSON.stringify", "JSON.decode", "Object.fromJSON"],
+      "note": "JSON.stringify goes the other way.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse"
+    }
+  ]
+}

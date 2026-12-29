@@ -1,0 +1,174 @@
+{
+  "title": "Animals",
+  "description": "Records of the animal world",
+  "questions": [
+    {
+      "text": "What is the largest animal that has ever lived?",
+      "answer": "The blue whale",
+      "wrong": ["Argentinosaurus", "The sperm whale", "The African elephant"],
+      "note": "It can be 30 m long and weigh about 200 tonnes.",
+      "source": "https://en.wikipedia.org/wiki/Blue_whale"
+    },
+    {
+      "text": "Which is the fastest land animal?",
+      "answer": "The cheetah",
+      "wrong": ["The pronghorn", "The lion", "The greyhound"],
+      "note": "It reaches 93 to 104 km/h in short bursts.",
+      "source": "https://en.wikipedia.org/wiki/Cheetah"
+    },
+    {
+      "text": "How many hearts does an octopus have?",
+      "answer": "3",
+      "wrong": ["1", "2", "8"],
+      "note": "Two pump blood through the gills and one through the body.",
+      "source": "https://en.wikipedia.org/wiki/Octopus"
+    },
+    {
+      "text": "What is the largest living bird?",
+      "answer": "The ostrich",
+      "wrong": ["The emu", "The albatross", "The cassowary"],
+      "note": "It cannot fly, but it runs at up to 70 km/h.",
+      "source": "https://en.wikipedia.org/wiki/Common_ostrich"
+    },
+    {
+      "text": "Which mammal can truly fly?",
+      "answer": "The bat",
+      "wrong": ["The flying squirrel", "The sugar glider", "The colugo"],
+      "note": "The others only glide.",
+      "source": "https://en.wikipedia.org/wiki/Bat"
+    },
+    {
+      "text": "How many legs does a spider have?",
+      "answer": "8",
+      "wrong": ["6", "10", "12"],
+      "note": "Insects have 6. Spiders are arachnids.",
+      "source": "https://en.wikipedia.org/wiki/Spider"
+    },
+    {
+      "text": "Which is the tallest animal?",
+      "answer": "The giraffe",
+      "wrong": ["The African elephant", "The moose", "The ostrich"],
+      "note": "Grown giraffes stand 4.3 to 5.7 m tall.",
+      "source": "https://en.wikipedia.org/wiki/Giraffe"
+    },
+    {
+      "text": "What do giant pandas mostly eat?",
+      "answer": "Bamboo",
+      "wrong": ["Eucalyptus", "Fish", "Fruit"],
+      "note": "Bamboo makes up almost all of their food, though they are carnivorans.",
+      "source": "https://en.wikipedia.org/wiki/Giant_panda"
+    },
+    {
+      "text": "Which mammal lays eggs?",
+      "answer": "The platypus",
+      "wrong": ["The kangaroo", "The hedgehog", "The armadillo"],
+      "note": "The platypus and the echidnas are the only mammals that lay eggs.",
+      "source": "https://en.wikipedia.org/wiki/Platypus"
+    },
+    {
+      "text": "How long is an elephant pregnant?",
+      "answer": "One and a half to two years",
+      "wrong": ["About 4 months", "About 9 months", "About 4 years"],
+      "note": "A mother then waits at least four years before the next calf.",
+      "source": "https://en.wikipedia.org/wiki/Elephant"
+    },
+    {
+      "text": "What is a baby kangaroo called?",
+      "answer": "A joey",
+      "wrong": ["A cub", "A kit", "A calf"],
+      "note": "It grows in its mother's pouch.",
+      "source": "https://en.wikipedia.org/wiki/Kangaroo"
+    },
+    {
+      "text": "Which animal stands for Scotland on the royal coat of arms of the United Kingdom?",
+      "answer": "The unicorn",
+      "wrong": ["The lion", "The red deer", "The golden eagle"],
+      "note": "The lion on the other side stands for England.",
+      "source": "https://en.wikipedia.org/wiki/Unicorn"
+    },
+    {
+      "text": "Which bird can fly backwards?",
+      "answer": "The hummingbird",
+      "wrong": ["The swift", "The kingfisher", "The sparrow"],
+      "note": "It beats its wings dozens of times a second and can hover.",
+      "source": "https://en.wikipedia.org/wiki/Hummingbird"
+    },
+    {
+      "text": "What is an animal that eats both plants and meat called?",
+      "answer": "An omnivore",
+      "wrong": ["A herbivore", "A carnivore", "An insectivore"],
+      "note": "Bears, pigs and people are omnivores.",
+      "source": "https://en.wikipedia.org/wiki/Omnivore"
+    },
+    {
+      "text": "Which animal is the longest-living vertebrate known?",
+      "answer": "The Greenland shark",
+      "wrong": ["The bowhead whale", "The Galápagos tortoise", "The koi carp"],
+      "note": "One study put its oldest shark at 272 to 510 years.",
+      "source": "https://en.wikipedia.org/wiki/Greenland_shark"
+    },
+    {
+      "text": "Which of these animals lives in Antarctica?",
+      "answer": "The emperor penguin",
+      "wrong": ["The polar bear", "The walrus", "The Arctic fox"],
+      "note": "Polar bears live in the Arctic, at the other end of the world.",
+      "source": "https://en.wikipedia.org/wiki/Emperor_penguin"
+    },
+    {
+      "text": "How many legs does an insect have?",
+      "answer": "6",
+      "wrong": ["4", "8", "10"],
+      "note": "Three pairs, all on the middle part of the body, the thorax.",
+      "source": "https://en.wikipedia.org/wiki/Insect"
+    },
+    {
+      "text": "What is the largest fish?",
+      "answer": "The whale shark",
+      "wrong": ["The great white shark", "The basking shark", "The blue whale"],
+      "note": "The blue whale is larger, but it is a mammal.",
+      "source": "https://en.wikipedia.org/wiki/Whale_shark"
+    },
+    {
+      "text": "Which continent has no native ants?",
+      "answer": "Antarctica",
+      "wrong": ["Australia", "South America", "Europe"],
+      "note": "Ants live on every other continent.",
+      "source": "https://en.wikipedia.org/wiki/Ant"
+    },
+    {
+      "text": "What do koalas eat?",
+      "answer": "Eucalyptus leaves",
+      "wrong": ["Bamboo", "Grass", "Insects"],
+      "note": "The leaves give so little energy that koalas sleep up to 20 hours a day.",
+      "source": "https://en.wikipedia.org/wiki/Koala"
+    },
+    {
+      "text": "Which camel has two humps?",
+      "answer": "The Bactrian camel",
+      "wrong": ["The dromedary", "The llama", "The alpaca"],
+      "note": "The dromedary has one. Wild Bactrian camels live in China and Mongolia.",
+      "source": "https://en.wikipedia.org/wiki/Bactrian_camel"
+    },
+    {
+      "text": "Which bird lays the largest eggs?",
+      "answer": "The ostrich",
+      "wrong": ["The emu", "The bald eagle", "The swan"],
+      "note": "An ostrich egg weighs about 1.4 kg.",
+      "source": "https://en.wikipedia.org/wiki/Common_ostrich"
+    },
+    {
+      "text": "What do bees make from nectar?",
+      "answer": "Honey",
+      "wrong": ["Wax", "Royal jelly", "Propolis"],
+      "note": "Wax comes from glands on their bodies.",
+      "source": "https://en.wikipedia.org/wiki/Honey"
+    },
+    {
+      "text": "How many arms does a starfish usually have?",
+      "answer": "5",
+      "wrong": ["4", "6", "8"],
+      "note": "Most species have five, but some have many more.",
+      "source": "https://en.wikipedia.org/wiki/Starfish"
+    }
+  ]
+}
