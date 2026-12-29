@@ -1,0 +1,47 @@
+{
+  "name": "quiz-battle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time quiz duel where the server owns the clock, the answers and the score",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "dev": "vite build && wrangler d1 migrations apply DB --local --force && wrangler dev",
+    "demo": "vite -c vite.demo.config.ts",
+    "test": "vitest run && vitest run -c vitest.demo.config.ts",
+    "lint": "biome check . && tsc && tsc -p src/worker && tsc -p demo",
+    "check:sources": "node scripts/check-sources.mjs",
+    "build": "vite build",
+    "build:demo": "vite build -c vite.demo.config.ts",
+    "deploy": "vite build && wrangler deploy && wrangler d1 migrations apply DB --remote"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "DB": {
+        "description": "A D1 database for the results of finished duels. It feeds the leaderboard of the last 30 days, and a duel finishes without it."
+      },
+      "DUELS": {
+        "description": "One Durable Object per duel. It owns the clock, the answers and the score."
+      }
+    }
+  }
+}
